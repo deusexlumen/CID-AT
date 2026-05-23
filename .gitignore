@@ -1,0 +1,20 @@
+# Files that should not be tracked by git
+
+# Outreach drafts — personal communication templates
+outreach_walker.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
